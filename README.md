@@ -115,6 +115,10 @@ The tests need ffmpeg, and Chrome or Edge. The web page is in `ui/`; its built f
 
 How it is built, and what was measured: [PLAN.md](PLAN.md).
 
-## Third-party parts in the web page
+## License
+
+[MIT](LICENSE). The parts below keep their own licenses.
+
+### Third-party parts in the web page
 
 `ui/dist` contains [Svelte](https://github.com/sveltejs/svelte) and [marked](https://github.com/markedjs/marked) (MIT), [DOMPurify](https://github.com/cure53/DOMPurify) (Apache-2.0 or MPL-2.0), [Mediabunny](https://github.com/Vanilagy/mediabunny) (MPL-2.0, unchanged) and the font [Instrument Sans](https://github.com/Instrument/instrument-sans) (OFL-1.1). Their source is at these links.
