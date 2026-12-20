@@ -1,0 +1,21 @@
+{
+  "name": "devreel-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "svelte-check --threshold warning && vite build"
+  },
+  "devDependencies": {
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "dompurify": "^3.5.2",
+    "marked": "^18.4.2",
+    "mediabunny": "^1.66.8",
+    "svelte": "^5.62.0",
+    "svelte-check": "^4.8.1",
+    "thumbhash": "^0.1.1",
+    "typescript": "~5.9",
+    "vite": "^8.4.4"
+  }
+}
